@@ -1,0 +1,1685 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Training manual for advanced PSOC 4 CAPSENSE widgets.">
+      
+      
+        <meta name="author" content="Infineon Technologies">
+      
+      
+      
+        <link rel="prev" href="Presentation/PSOC%28TM%29%204%20CAPSENSE%28TM%29%20advanced%20widgets.pdf">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Training Manual - PSOC™ 4 Advanced CAPSENSE Widgets Training</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/extra.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#psoctm-4-advanced-capsensetm-widgets-training-manual" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="PSOC™ 4 Advanced CAPSENSE Widgets Training" class="md-header__button md-logo" aria-label="PSOC™ 4 Advanced CAPSENSE Widgets Training" data-md-component="logo">
+      
+  <img src="assets/images/infineon_logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            PSOC™ 4 Advanced CAPSENSE Widgets Training
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Training Manual
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/Infineon/mtb-training-psoc-4-msclp-advanced-widgets" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Infineon/mtb-training-psoc-4-msclp-advanced-widgets
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="PSOC™ 4 Advanced CAPSENSE Widgets Training" class="md-nav__button md-logo" aria-label="PSOC™ 4 Advanced CAPSENSE Widgets Training" data-md-component="logo">
+      
+  <img src="assets/images/infineon_logo.png" alt="logo">
+
+    </a>
+    PSOC™ 4 Advanced CAPSENSE Widgets Training
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Infineon/mtb-training-psoc-4-msclp-advanced-widgets" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Infineon/mtb-training-psoc-4-msclp-advanced-widgets
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Presentation/PSOC%28TM%29%204%20CAPSENSE%28TM%29%20advanced%20widgets.pdf" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Training Manual
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="PSOC%28TM%29_4_advanced_CAPSENSE_widgets_training_manual.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Training Manual
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+  
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#about-this-document" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        About this document
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#table-of-contents" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Table of contents
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#introduction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Introduction
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#required-development-tools-and-prerequisites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Required development tools and prerequisites
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lab-1-capsensetm-sliders-with-gesture-tuning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lab 1: CAPSENSE&trade; sliders with gesture tuning
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lab-2-enabling-gestures-on-touchpads" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lab 2: Enabling gestures on touchpads
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lab-3-configuring-firmware-for-wear-detection" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lab 3: Configuring firmware for wear detection
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#references" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        References
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#revision-history" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Revision history
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#disclaimer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Disclaimer
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="psoctm-4-advanced-capsensetm-widgets-training-manual">PSOC&trade; 4 Advanced CAPSENSE&trade; widgets training manual<a class="headerlink" href="#psoctm-4-advanced-capsensetm-widgets-training-manual" title="Permanent link">&para;</a></h1>
+<h2 id="about-this-document">About this document<a class="headerlink" href="#about-this-document" title="Permanent link">&para;</a></h2>
+<h3 id="scope-and-purpose">Scope and purpose<a class="headerlink" href="#scope-and-purpose" title="Permanent link">&para;</a></h3>
+<p>This manual provides instructions for advanced CAPSENSE&trade; widgets on PSOC&trade; 4 devices.</p>
+<h3 id="intended-audience">Intended audience<a class="headerlink" href="#intended-audience" title="Permanent link">&para;</a></h3>
+<p>This manual is intended for design engineers, technicians, and electronic systems developers.</p>
+<h2 id="table-of-contents">Table of contents<a class="headerlink" href="#table-of-contents" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="#about-this-document">About this document</a></li>
+<li><a href="#introduction">Introduction</a></li>
+<li><a href="#required-development-tools-and-prerequisites">Required development tools and prerequisites</a></li>
+<li><a href="#lab-1-capsensetm-sliders-with-gesture-tuning">Lab 1: CAPSENSE&trade; sliders with gesture tuning</a></li>
+<li><a href="#lab-2-enabling-gestures-on-touchpads">Lab 2: Enabling gestures on touchpads</a></li>
+<li><a href="#lab-3-configuring-firmware-for-wear-detection">Lab 3: Configuring firmware for wear detection</a></li>
+<li><a href="#references">References</a></li>
+<li><a href="#revision-history">Revision History</a></li>
+<li><a href="#disclaimer">Disclaimer</a></li>
+</ul>
+<h2 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h2>
+<p>This manual provides the following hands-on firmware labs for advanced CAPSENSE&trade; widgets on PSOC&trade; 4 kits:</p>
+<ol>
+<li>Tune gestures on a CAPSENSE&trade; slider</li>
+<li>Enable and tune gestures on a touchpad</li>
+<li>Configure firmware for wear detection</li>
+</ol>
+<hr />
+<h2 id="required-development-tools-and-prerequisites">Required development tools and prerequisites<a class="headerlink" href="#required-development-tools-and-prerequisites" title="Permanent link">&para;</a></h2>
+<h3 id="tools">Tools<a class="headerlink" href="#tools" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>ModusToolbox&trade; software</strong> v3.9 or later (recommended installation via <a href="https://softwaretools.infineon.com/tools/com.ifx.tb.tool.modustoolboxsetup">ModusToolbox&trade; Setup tool</a>)</li>
+<li><a href="https://code.visualstudio.com/"><strong>Microsoft Visual Studio Code</strong></a> with the <a href="https://marketplace.visualstudio.com/items?itemName=InfineonAG.modustoolbox-for-vscode"><strong>ModusToolbox&trade; for VS Code</strong></a> extension installed</li>
+<li><strong>ModusToolbox&trade; Programming Tools</strong> v1.9.0 or later (installed by <a href="https://softwaretools.infineon.com/tools/com.ifx.tb.tool.modustoolboxsetup">ModusToolbox&trade; Setup tool</a> as a dependency to ModusToolbox&trade; v3.9)</li>
+<li><strong>ModusToolbox&trade; CAPSENSE&trade; and Multi-Sense Pack</strong> v1.6.0 or later (recommended installation via <a href="https://softwaretools.infineon.com/tools/com.ifx.tb.tool.modustoolboxsetup">ModusToolbox&trade; Setup tool</a>)</li>
+<li><strong>PSOC&trade; 4000T Prototyping Kit</strong> (<a href="https://www.infineon.com/evaluation-board/CY8CPROTO-040T">CY8CPROTO-040T</a>)</li>
+</ul>
+<p><img src="assets/images/cy8cproto_040t.png" alt="CY8CPROTO-040T" style="width:400px; height:auto; display:block; margin:0 auto;" /></p>
+<ul>
+<li><strong>PSOC&trade; 4100T Plus Prototyping Kit</strong> (<a href="https://www.infineon.com/evaluation-board/CY8CPROTO-041TP">CY8CPROTO-041TP</a>)</li>
+</ul>
+<p><img src="assets/images/cy8cproto_041tp.png" alt="CY8CPROTO-041TP" style="width:400px; height:auto; display:block; margin:0 auto;" /></p>
+<h3 id="prerequisites">Prerequisites<a class="headerlink" href="#prerequisites" title="Permanent link">&para;</a></h3>
+<p>Install the software and obtain the hardware listed in the <a href="#required-development-tools-and-prerequisites">Required development tools</a> section.</p>
+<p>This manual does not cover the basic concepts of ModusToolbox&trade; or the PSOC&trade; 4000T and PSOC&trade; 4100T Plus devices.</p>
+<ul>
+<li>For an introduction to PSOC&trade;, including a getting started guide to ModusToolbox&trade;, visit: <a href="https://www.infineon.com/product-information/psocdeveloper">PSOC&trade; Developer</a></li>
+<li>For the PSOC&trade; 4 CAPSENSE&trade; using PSOC&trade; 4000T and PSOC&trade; 4100T Plus training, visit: <a href="https://github.com/Infineon/mtb-training-psoc-4-msclp-capsense">PSOC&trade; 4 CAPSENSE&trade; Training Manual</a></li>
+</ul>
+<hr />
+<h2 id="lab-1-capsensetm-sliders-with-gesture-tuning">Lab 1: CAPSENSE&trade; sliders with gesture tuning<a class="headerlink" href="#lab-1-capsensetm-sliders-with-gesture-tuning" title="Permanent link">&para;</a></h2>
+<h3 id="objective">Objective<a class="headerlink" href="#objective" title="Permanent link">&para;</a></h3>
+<p>In this lab, enable and tune gestures on the CSD CAPSENSE&trade; slider on the PSOC&trade; 4000T prototyping kit. The CAPSENSE&trade; Configurator <a href="https://www.infineon.com/assets/row/public/documents/30/44/infineon-modustoolbox-capsense-configurator-user-guide-usermanual-en.pdf?fileId=8ac78c8c8e7ead30018ea595528d128a">user guide</a> describes the implementation of CAPSENSE&trade; gestures in the <strong>Gesture parameters</strong> section.</p>
+<p>For more information about tuning a CAPSENSE&trade; slider, see <a href="https://github.com/Infineon/mtb-example-psoc4-msclp-low-power-csd-slider">README</a> <strong>Tuning procedure</strong>.</p>
+<p>Reference implementation: <a href="https://github.com/Infineon/mtb-training-psoc-4-msclp-advanced-widgets/tree/main/Lab_Solutions/lab_1_slider_with_gestures/main.c"><strong>main.c: Lab 1 slider with gestures</strong></a></p>
+<h3 id="project-creation">Project creation<a class="headerlink" href="#project-creation" title="Permanent link">&para;</a></h3>
+<ol>
+<li><span id="step1-workspace-creation"></span>Open <strong>ModusToolbox&trade;</strong> from the <strong>Windows Start</strong> menu</li>
+</ol>
+<blockquote>
+<p><strong>Note:</strong> If you have not installed ModusToolbox&trade;, see the <a href="#required-development-tools-and-prerequisites">Required development tools</a> section.</p>
+</blockquote>
+<p><img src="assets/images/opening_modustoolbox_from_windows_11_start.png" alt="Running ModusToolbox Dashboard" style="width:427px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="2">
+<li><span id="step2-directory-selection"></span>Select <strong>Microsoft Visual Studio Code</strong> as your <strong>Target IDE</strong>, and then click <strong>Launch Project Creator</strong></li>
+</ol>
+<p><img src="assets/images/launch_project_creator.png" alt="Launching Project Creator" style="width:1200px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="3">
+<li><strong>Project Creator</strong> prompts you to select a <strong>Board Support Package</strong> (BSP)</li>
+</ol>
+<blockquote>
+<p><strong>Note:</strong> BSPs are aligned with development and evaluation kits, providing the files for basic device functionality. A BSP typically includes a <code>design.modus</code> file that configures clocks and other board-specific capabilities. This file is used by the ModusToolbox&trade; configurators. The BSP also includes the required device support code for the device on the board. You can modify the configuration to meet application requirements.</p>
+</blockquote>
+<ol start="4">
+<li>Select the <strong>CY8CPROTO-040T</strong> BSP under the <strong>PSOC&trade; 4 BSPs</strong>, then click <strong>Next</strong></li>
+</ol>
+<p><img src="assets/images/selecting_the_psoc_4000t_bsp.png" alt="Project Creator BSP Selection" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="5">
+<li>In the application selection menu under <strong>Sensing</strong>, select the <strong>MSCLP Low Power CSD Slider application</strong>, and then click <strong>Create</strong></li>
+</ol>
+<p><img src="assets/images/select_the_msclp_low_power_csd_slider_application.png" alt="Project Creator example code creation" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="6">
+<li>Click <strong>Create</strong> to generate a new project folder under the <strong>Application root path</strong>. Navigate to the project directory and open the <code>.code-workspace</code> file in Microsoft Visual Studio Code</li>
+</ol>
+<p><img src="assets/images/csd_slider_vscode_workspace_file.png" alt="VSCODE workspace file after project creation" style="width:700px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="7">
+<li>In Microsoft Visual Studio Code, ensure that the <strong>ModusToolbox&trade; for VS Code</strong> extension is installed and running. Once the extension is running, it will appear in the main panel</li>
+</ol>
+<p><img src="assets/images/csd_slider_vscode_modustoolbox_extension.png" alt="ModusToolbox for VS Code extension panel in the project workspace" style="width:1200px; height:auto; display:block; margin:0 auto;" /></p>
+<p><br></p>
+<blockquote>
+<p><strong>Note:</strong> VS Code may launch the workspace in <strong>Restricted Mode</strong>. If this happens, locate the blue ribbon below the taskbar indicating <strong>Restricted Mode</strong> and select <strong>Manage</strong>. A <strong>Workspace Trust</strong> window pops up. Select <strong>Trust</strong> and close the window. The workspace will refresh, and the ModusToolbox&trade; for VS Code extension will display after a brief delay.</p>
+</blockquote>
+<p><img src="assets/images/restricted_mode.png" alt="VS Code extension prompting to fix tasks and settings" style="width:1000px; height:auto; display:block; margin:0 auto;" /></p>
+<blockquote>
+<p><strong>Note:</strong> The ModusToolbox&trade; for VS Code extension may display buttons indicating that the VS Code tasks and settings need to be updated. Click the corresponding buttons to update the tasks and settings. This is due to a minor version mismatch between the ModusToolbox&trade; tools and the VS Code extension and does not affect functionality.</p>
+</blockquote>
+<p><img src="assets/images/vscode_fix_tasks_settings_prompt.png" alt="VS Code extension prompting to fix tasks and settings" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+<hr />
+<h3 id="enable-gestures">Enable gestures<a class="headerlink" href="#enable-gestures" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Open the <strong>CAPSENSE&trade; Configurator</strong> from the <strong>ModusToolbox&trade; for VS Code</strong> extension</li>
+</ol>
+<p><img src="assets/images/launching_capsense_configurator_from_modustoolbox_vscode_extension.png" alt="Launching the CAPSENSE Configurator from the ModusToolbox for VS Code extension" style="width:800px; height:auto; display:block; margin:0 auto;"></p>
+<ol start="2">
+<li>Navigate to the <strong>Advanced</strong> &gt; <strong>Widget Details</strong> tab, select the <strong>LinearSlider0</strong> widget, locate the <strong>Gesture parameters</strong>, and enable the desired gestures. Keep the default gesture settings for now. You will tune them later</li>
+</ol>
+<p><img src="assets/images/csd_slider_enable_gestures.png" alt="CAPSENSE Configurator gesture parameters for the LinearSlider0 widget" style="width:800px; height:auto; display:block; margin:0 auto;"></p>
+<blockquote>
+<p><strong>Note:</strong> Depending on the version of the code example used during training, touchpad gestures may need to be disabled. Click the tool icon for each notice, then disable the indicated gesture.</p>
+</blockquote>
+<p><img src="assets/images/csd_slider_disable_touchpad_gestures.png" alt="CAPSENSE Configurator notices for disabling touchpad gestures" style="width:600px; height:auto; display:block; margin:0 auto;"></p>
+<ol start="3">
+<li>
+<p>Save the configuration and close <strong>CAPSENSE&trade; Configurator</strong></p>
+</li>
+<li>
+<p>Open the <code>main.c</code> file</p>
+</li>
+<li>
+<p>Add the gesture timestamp interval macro</p>
+</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="cm">/*******************************************************************************</span>
+<span class="cm"> * User configurable Macros</span>
+<span class="cm"> ********************************************************************************/</span>
+<span class="cp">#ifdef CY_CAPSENSE_GESTURE_EN</span>
+<span class="cp">#define TIMESTAMP_INTERVAL_IN_MILSEC    (50u)</span>
+<span class="cp">#endif </span>
+</code></pre></div>
+<ol start="6">
+<li>Update the definitions for the <strong>SysTick</strong> interval. Replace the existing definitions just before the finite state machine enumeration definition</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="cp">#if (ENABLE_RUN_TIME_MEASUREMENT)</span>
+<span class="cp">#define SYS_TICK_INTERVAL           (0x00FFFFFF)</span>
+<span class="cp">#define TIME_PER_TICK_IN_US         ((float)1/CY_CAPSENSE_CPU_CLK)*TIME_IN_US</span>
+<span class="cp">#elif(CY_CAPSENSE_GESTURE_EN)</span>
+<span class="cp">#define TIME_PER_TICK_IN_US         ((float)1/CY_CAPSENSE_CPU_CLK)*TIME_IN_US</span>
+<span class="cp">#define SYS_TICK_INTERVAL           (TIMESTAMP_INTERVAL_IN_MILSEC*1000/(TIME_PER_TICK_IN_US))</span>
+<span class="cp">#endif</span>
+</code></pre></div>
+<ol start="7">
+<li>Enable the <strong>SysTick</strong> function prototypes when gestures are enabled. Replace the existing prototypes just below the function prototypes for the CAPSENSE&trade; initialization and ISR</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="cp">#if (ENABLE_RUN_TIME_MEASUREMENT || CY_CAPSENSE_GESTURE_EN)</span>
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">init_sys_tick</span><span class="p">(</span><span class="kt">void</span><span class="p">);</span>
+<span class="cp">#endif</span>
+
+<span class="cp">#if ENABLE_RUN_TIME_MEASUREMENT</span>
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">start_runtime_measurement</span><span class="p">();</span>
+<span class="k">static</span><span class="w"> </span><span class="kt">uint32_t</span><span class="w"> </span><span class="nf">stop_runtime_measurement</span><span class="p">();</span>
+<span class="cp">#endif</span>
+</code></pre></div>
+<ol start="8">
+<li>Enable the <strong>SysTick</strong> functions when gestures are enabled. These should be near the bottom of the file between the ezi2c ISR and the LED control function</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="cm">/*******************************************************************************</span>
+<span class="cm"> * Function Name: SysTickCallback</span>
+<span class="cm"> ********************************************************************************</span>
+<span class="cm"> * Summary:</span>
+<span class="cm"> * Wrapper function for incrementing gesture timestamp and handling LED on time</span>
+<span class="cm"> *</span>
+<span class="cm"> *******************************************************************************/</span>
+<span class="cp">#if (CY_CAPSENSE_GESTURE_EN)</span>
+<span class="kt">void</span><span class="w"> </span><span class="nf">SysTickCallback</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">Cy_CapSense_IncrementGestureTimestamp</span><span class="p">(</span><span class="o">&amp;</span><span class="n">cy_capsense_context</span><span class="p">);</span>
+<span class="p">}</span>
+<span class="cp">#endif</span>
+
+<span class="cp">#if (ENABLE_RUN_TIME_MEASUREMENT || CY_CAPSENSE_GESTURE_EN)</span>
+<span class="cm">/*******************************************************************************</span>
+<span class="cm"> * Function Name: init_sys_tick</span>
+<span class="cm"> ********************************************************************************</span>
+<span class="cm"> * Summary:</span>
+<span class="cm"> *  initializes the system tick with highest possible value to start counting down.</span>
+<span class="cm"> *</span>
+<span class="cm"> *******************************************************************************/</span>
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">init_sys_tick</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">Cy_SysTick_Init</span><span class="w"> </span><span class="p">(</span><span class="n">CY_SYSTICK_CLOCK_SOURCE_CLK_CPU</span><span class="w"> </span><span class="p">,</span><span class="n">SYS_TICK_INTERVAL</span><span class="w"> </span><span class="p">);</span>
+<span class="w">    </span><span class="n">cy_capsense_context</span><span class="p">.</span><span class="n">ptrCommonContext</span><span class="o">-&gt;</span><span class="n">timestampInterval</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">TIMESTAMP_INTERVAL_IN_MILSEC</span><span class="p">;</span>
+<span class="w">    </span><span class="cp">#if (CY_CAPSENSE_GESTURE_EN)</span>
+<span class="w">    </span><span class="n">Cy_SysTick_SetCallback</span><span class="p">(</span><span class="mi">0u</span><span class="p">,</span><span class="n">SysTickCallback</span><span class="p">);</span>
+<span class="w">    </span><span class="cp">#endif</span>
+<span class="p">}</span>
+<span class="cp">#endif</span>
+</code></pre></div>
+<ol start="9">
+<li>At the beginning of <code>main()</code>, after the CYBSP initialization function, update the conditional statement to initialize <strong>SysTick</strong> when gestures are enabled</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="cp">#if (ENABLE_RUN_TIME_MEASUREMENT || CY_CAPSENSE_GESTURE_EN)</span>
+<span class="n">init_sys_tick</span><span class="p">();</span>
+<span class="cp">#endif</span>
+</code></pre></div>
+<ol start="10">
+<li>Run the widget decoder. This is in the <strong>ACTIVE_MODE</strong> case after the active slots are scanned</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="n">Cy_CapSense_ProcessAllWidgets</span><span class="p">(</span><span class="o">&amp;</span><span class="n">cy_capsense_context</span><span class="p">);</span>
+
+<span class="cp">#if (CY_CAPSENSE_GESTURE_EN)</span>
+<span class="cm">/*decode all the gestures*/</span>
+<span class="n">Cy_CapSense_DecodeWidgetGestures</span><span class="p">(</span><span class="n">CY_CAPSENSE_LINEARSLIDER0_WDGT_ID</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">cy_capsense_context</span><span class="p">);</span>
+<span class="cp">#endif</span>
+</code></pre></div>
+<h3 id="validate-and-tune-the-gesture-parameters">Validate and tune the gesture parameters<a class="headerlink" href="#validate-and-tune-the-gesture-parameters" title="Permanent link">&para;</a></h3>
+<p>The slider maximum position is 100 and the board slider is 37 mm long, so each position corresponds to approximately 0.37 mm. Gesture parameter distance values are expressed in coordinate units, not millimeters. Timeout values are expressed in milliseconds when the 50 ms SysTick timestamp interval is used. The values in the <strong>Starting value</strong> column are recommended starting points for this slider design and should be validated experimentally.</p>
+<ol>
+<li>Program the device</li>
+</ol>
+<p><img src="assets/images/programming_device_from_modustoolbox_vscode_extension.png" alt="ModusToolbox for VS Code panel for programming the device" style="width:800px; height:auto; display:block; margin:0 auto;"></p>
+<ol start="2">
+<li>Open the <strong>CAPSENSE&trade; Tuner</strong> from the <strong>ModusToolbox&trade; for VS Code</strong> extension</li>
+</ol>
+<p><img src="assets/images/launching_capsense_tuner_from_modustoolbox_vscode_extension.png" alt="Launching the CAPSENSE Tuner from the ModusToolbox for VS Code extension" style="width:800px; height:auto; display:block; margin:0 auto;"></p>
+<ol start="3">
+<li>Ensure SW2 is set up for <strong>I2C</strong>, and then confirm the communication settings</li>
+</ol>
+<p><img src="assets/images/csd_slider_tuner_com_settings.png" alt="tuner settings" style="width:800px; height:auto; display:block; margin:0 auto;"></p>
+<ol start="4">
+<li>Connect to the device, start streaming, and enable the slider widget</li>
+</ol>
+<p><img src="assets/images/csd_slider_tuner_connect_and_stream.png" alt="CSD slider tuner connect and stream" style="width:400px; height:auto; display:block; margin:0 auto;"></p>
+<ol start="5">
+<li>Open the <strong>View</strong> menu in the <strong>CAPSENSE&trade; Tuner</strong>, and then select <strong>Gesture Event History</strong> and <strong>Gesture Monitor</strong></li>
+</ol>
+<p><img src="assets/images/gesture_monitor_and_event_views.png" alt="Gesture monitor and event views" style="width:400px; height:auto; display:block; margin:0 auto;"></p>
+<ol start="6">
+<li>Start the gesture event history log</li>
+</ol>
+<p><img src="assets/images/starting_gesture_event_history_log.png" alt="Starting the gesture event history log" style="width:400px; height:auto; display:block; margin:0 auto;"></p>
+<blockquote>
+<p><strong>Note:</strong> The gesture event history logs all events. You should see a <strong>Touch Down</strong>, followed by the detected gesture, and then a <strong>Lift Off</strong> event</p>
+</blockquote>
+<p><img src="assets/images/gesture_event_history_scroll_and_flick.png" alt="gesture event history log" style="width:400px; height:auto; display:block; margin:0 auto;"></p>
+<ol start="7">
+<li>Use the <strong>Gesture Monitor</strong> window to view detected gestures in real time</li>
+</ol>
+<p><img src="assets/gifs/gesture_monitor_scroll_right.gif" alt="Gesture Monitor scrolling right" style="width:800px; height:auto; display:block; margin:0 auto;"></p>
+<blockquote>
+<p><strong>Note:</strong> In the <strong>Graph View</strong> tab, select the <strong>Position</strong> graph to view the positions reported by the slider during the gesture. Use the graph to identify the last valid position before lift-off, because the event logger does not report a position for any event that is detected on lift-off.</p>
+</blockquote>
+<ol start="8">
+<li>Apply the starting value suggestions from the table below, test each enabled gesture on the slider, and observe the displayed gesture result</li>
+</ol>
+<p>Use the gesture results to evaluate the current settings before tuning the parameters in the following table:</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Description</th>
+<th>Starting value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Click timeout maximum</td>
+<td>Maximum duration of a click</td>
+<td>300 ms</td>
+</tr>
+<tr>
+<td>Click timeout minimum</td>
+<td>Minimum duration of a click</td>
+<td>50 ms</td>
+</tr>
+<tr>
+<td>Click distance maximum</td>
+<td>Maximum movement allowed for a click</td>
+<td>3 positions (about 1.11 mm)</td>
+</tr>
+<tr>
+<td>Second-click interval maximum</td>
+<td>Maximum interval between clicks for a double click</td>
+<td>300 ms</td>
+</tr>
+<tr>
+<td>Second-click interval minimum</td>
+<td>Minimum interval between clicks for a double click</td>
+<td>100 ms</td>
+</tr>
+<tr>
+<td>Second-click distance maximum</td>
+<td>Maximum movement allowed between clicks</td>
+<td>5 positions (about 1.85 mm)</td>
+</tr>
+<tr>
+<td>Long-press timeout minimum</td>
+<td>Minimum hold time for a long press</td>
+<td>750 ms</td>
+</tr>
+<tr>
+<td>Long-press distance maximum</td>
+<td>Maximum movement allowed during a long press</td>
+<td>5 positions (about 1.85 mm)</td>
+</tr>
+<tr>
+<td>Scroll debounce</td>
+<td>Number of consecutive scans used to debounce scrolling</td>
+<td>2 scans</td>
+</tr>
+<tr>
+<td>Scroll distance minimum</td>
+<td>Minimum movement required to recognize scrolling</td>
+<td>2 positions (about 0.74 mm)</td>
+</tr>
+<tr>
+<td>Flick timeout maximum</td>
+<td>Maximum duration of a flick</td>
+<td>250 ms</td>
+</tr>
+<tr>
+<td>Flick distance minimum</td>
+<td>Minimum movement required to recognize a flick</td>
+<td>25 positions (about 9.25 mm)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="example-calculation-from-the-gesture-event-history">Example calculation from the gesture event history<a class="headerlink" href="#example-calculation-from-the-gesture-event-history" title="Permanent link">&para;</a></h3>
+<p>The event history in the preceding image shows a <strong>Touch Down</strong> at position 17 at 09:59:13.656, followed by scroll positions 50, 73, and 90 at 09:59:13.695, 09:59:13.716, and 09:59:13.735. The log then reports a <strong>One-finger Flick</strong> and <strong>Lift Off</strong> at 09:59:13.774.</p>
+<p>Use the position and timestamp values to compare this gesture with the recommended parameters:</p>
+<ol>
+<li>
+<p>The position changes between consecutive scroll events are:</p>
+<div class="highlight"><pre><span></span><code>50 - 17 = 33 positions
+73 - 50 = 23 positions
+90 - 73 = 17 positions
+</code></pre></div>
+<p>Each change is greater than the recommended <strong>Scroll distance minimum</strong> of 5 positions. The total reported movement from touchdown to the last scroll position is 73 positions, or approximately 27.01 mm using 0.37 mm per position.</p>
+</li>
+<li>
+<p>The elapsed time from touchdown to the first scroll event is:</p>
+<div class="highlight"><pre><span></span><code>09:59:13.695 - 09:59:13.656 = 39 ms
+</code></pre></div>
+<p>The subsequent scroll updates occur 21 ms and 19 ms apart. These repeated position changes over multiple scans are consistent with a scrolling gesture and can be evaluated against the <strong>Scroll debounce</strong> setting of 2 scans.</p>
+</li>
+<li>
+<p>The elapsed time from touchdown to the reported flick and lift-off is:</p>
+<div class="highlight"><pre><span></span><code>09:59:13.774 - 09:59:13.656 = 118 ms
+</code></pre></div>
+<p>This is less than the recommended <strong>Flick timeout maximum</strong> of 250 ms. The last valid position before lift-off is 90, which is 73 positions from touchdown. This exceeds the <strong>Flick distance minimum</strong> of 25 positions (about 9.25 mm):</p>
+<div class="highlight"><pre><span></span><code>90 - 17 = 73 positions
+73 positions x 0.37 mm/position = 27.01 mm
+</code></pre></div>
+<p>The event logger does not report a position for the flick because the flick is recognized at lift-off, and the lift-off position is not considered valid. Use the last valid position in the event history or the <strong>Position</strong> graph as the tuning evidence. In this example, 73 positions and 118 ms show that the gesture is comfortably above the recommended 25 position     distance and below the 250 ms timeout. To tune the parameters, repeat the gesture with intentionally shorter and slower movements, record the last valid position and touchdown-to-lift-off time, and adjust one threshold at a time. For example, increase <strong>Flick distance minimum</strong> until an unintended short swipe no longer produces a flick, then verify that the intended gesture still exceeds the selected distance and remains within <strong>Flick timeout maximum</strong>.</p>
+</li>
+</ol>
+<p><img src="assets/images/csd_slider_updating_gesture_parameters.png" alt="Updating gesture parameters" style="width:400px; height:auto; display:block; margin:0 auto;"></p>
+<ol start="9">
+<li>Select one gesture and adjust one related parameter at a time. Record the parameter value, the gesture you performed, the reported touchdown and lift-off positions, the timestamp, and the detected gesture. Repeat each test several times, including intentional gestures and borderline movements, and use the observations to select values for your application rather than copying the project values unchanged</li>
+</ol>
+<blockquote>
+<p><strong>Note:</strong> Using the <strong>Gesture Event History</strong> view is especially helpful for determining the position change and timing for a gesture. </p>
+</blockquote>
+<p>During the investigation, observe the following behaviors:</p>
+<ul>
+<li>False positives: increase the relevant distance or timeout threshold only when it prevents an unintended classification; increase debounce or a minimum distance when noise is being recognized as movement</li>
+<li>Missed gestures: relax the relevant minimum distance or timeout, or reduce debounce, while checking that the change does not create false positives</li>
+<li>Low-power and Wake On Touch behavior: compare gesture results before and after entering Wake On Touch mode. Fast gestures, such as a click or double click, may be missed because the low-power WOT sensor and debounce settings delay or filter the touch. Adjust the WOT threshold and debounce, then verify detection reliability and power-state transitions together</li>
+</ul>
+<p>Define the final parameter set and explain the tradeoffs between responsiveness, false-positive rejection, gesture separation, slider resolution, and low-power behavior. Test the final settings with different gesture speeds and positions on the slider to check that the result is repeatable.</p>
+<h2 id="lab-2-enabling-gestures-on-touchpads">Lab 2: Enabling gestures on touchpads<a class="headerlink" href="#lab-2-enabling-gestures-on-touchpads" title="Permanent link">&para;</a></h2>
+<h3 id="objective_1">Objective<a class="headerlink" href="#objective_1" title="Permanent link">&para;</a></h3>
+<p>In this lab, enable and tune gestures on the CSX CAPSENSE&trade; touchpad on the PSOC&trade; 4100T Plus prototyping kit</p>
+<p>Reference configuration: <a href="https://github.com/Infineon/mtb-training-psoc-4-msclp-advanced-widgets/tree/main/Lab_Solutions/lab_2_touchpad_with_gestures/bsps/TARGET_APP_CY8CPROTO-041TP/config/"><strong>Lab 2 touchpad with gestures</strong></a></p>
+<h3 id="project-creation_1">Project creation<a class="headerlink" href="#project-creation_1" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p><span id="step1-workspace-creation"></span>Launch the <strong>Project Creator</strong> from the <strong>ModusToolbox&trade; Dashboard</strong></p>
+</li>
+<li>
+<p>Select the <strong>CY8CPROTO-041TP</strong> BSP under the <strong>PSOC&trade; 4 BSPs</strong>, and click <strong>Next</strong></p>
+</li>
+</ol>
+<p><img src="assets/images/selecting_the_psoc_4100tp_bsp.png" alt="Project Creator BSP Selection" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="3">
+<li>In the application selection menu under <strong>Sensing</strong>, select the <strong>MSCLP low-power multitouch mutual-capacitance touchpad</strong> application, and click <strong>Create</strong></li>
+</ol>
+<p><img src="assets/images/select_msclp_csx_touchpad_application.png" alt="Project Creator example code creation" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="4">
+<li>Clicking <strong>Create</strong> creates a new project under the <strong>Application root path</strong>, in a folder with the given project name. Navigate to the project directory, find the <code>.code-workspace</code> file, and open it with Microsoft Visual Studio Code</li>
+</ol>
+<p><img src="assets/images/csx_touchpad_vscode_workspace_file.png" alt="VSCODE workspace file after project creation" style="width:700px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="5">
+<li>In Microsoft Visual Studio Code, ensure the <strong>ModusToolbox&trade; for VS Code</strong> extension is installed and running. When the extension is running, it will appear in the main panel</li>
+</ol>
+<p><img src="assets/images/csx_touchpad_vscode_modustoolbox_extension.png" alt="ModusToolbox for VS Code extension panel in the project workspace" style="width:1200px; height:auto; display:block; margin:0 auto;" /></p>
+<p><br></p>
+<blockquote>
+<p><strong>Note:</strong> VS Code may launch the workspace in <strong>Restricted Mode</strong>. If this happens, locate the blue ribbon below the taskbar indicating <strong>Restricted Mode</strong> and select <strong>Manage</strong>. A <strong>Workspace Trust</strong> window pops up. Select <strong>Trust</strong> and close the window. The workspace will refresh and the ModusToolbox&trade; for VS Code extension will display after a brief delay.</p>
+</blockquote>
+<p><img src="assets/images/restricted_mode.png" alt="VS Code extension prompting to fix tasks and settings" style="width:1000px; height:auto; display:block; margin:0 auto;" /></p>
+<blockquote>
+<p><strong>Note:</strong> The ModusToolbox&trade; for VS Code extension may display buttons indicating that the VS Code tasks and settings need to be updated. Simply click the buttons to correct the issues. This is a minor version mismatch between the ModusToolbox&trade; tools and the VS Code extension and does not affect functionality.</p>
+</blockquote>
+<p><img src="assets/images/vscode_fix_tasks_settings_prompt.png" alt="VS Code extension prompting to fix tasks and settings" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+<h3 id="enable-and-tune-the-one-finger-edge-swipe-gesture">Enable and tune the one-finger edge swipe gesture<a class="headerlink" href="#enable-and-tune-the-one-finger-edge-swipe-gesture" title="Permanent link">&para;</a></h3>
+<p>In this project some typical touchpad gestures are already enabled. In this lab, you will enable the <strong>One-finger edge swipe</strong> gesture to demonstrate the process of enabling and tuning a new gesture.</p>
+<ol>
+<li>Open the <strong>CAPSENSE&trade; Configurator</strong> from the <strong>ModusToolbox&trade; for VS Code</strong> extension</li>
+</ol>
+<p><img src="assets/images/launching_capsense_configurator_from_modustoolbox_vscode_extension.png" alt="Launching the CAPSENSE Configurator from the ModusToolbox for VS Code extension" style="width:1200px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="2">
+<li>Navigate to the <strong>Advanced</strong> &gt; <strong>Widget Details</strong> tab, and then click the <strong>Touchpad</strong> widget. Open the <strong>Gesture parameters</strong> dropdown and observe the enabled gestures and their parameters. This project has pre-tuned gestures.Enable the <strong>one-finger edge swipe</strong> gesture. Save and close <strong>CAPSENSE&trade; Configurator</strong></li>
+</ol>
+<p><img src="assets/images/enable_one_finger_edge_swipe_gestures.png" alt="Enabling one-finger edge swipe gestures" style="width:1200px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="3">
+<li>Program the device</li>
+</ol>
+<p><img src="assets/images/csx_touchpad_programming_device_from_modustoolbox_vscode_extension.png" alt="ModusToolbox for VS Code panel for programming the CSX touchpad device" style="width:800px; height:auto; display:block; margin:0 auto;"></p>
+<ol start="4">
+<li>Open the <strong>CAPSENSE&trade; Tuner</strong> from the <strong>ModusToolbox&trade; for VS Code</strong> extension</li>
+</ol>
+<p><img src="assets/images/launching_capsense_tuner_from_modustoolbox_vscode_extension.png" alt="Launching the CAPSENSE Tuner from the ModusToolbox for VS Code extension" style="width:800px; height:auto; display:block; margin:0 auto;"></p>
+<ol start="5">
+<li>Confirm the communication settings</li>
+</ol>
+<p><img src="assets/images/csx_touchpad_tuner_com_settings.png" alt="tuner settings" style="width:800px; height:auto; display:block; margin:0 auto;"></p>
+<ol start="6">
+<li>Connect to the device, start streaming, and enable the touchpad widget</li>
+</ol>
+<p><img src="assets/images/csx_touchpad_tuner_connect_and_stream.png" alt="CAPSENSE Tuner controls for connecting to the CSX touchpad and streaming data" style="width:400px; height:auto; display:block; margin:0 auto;"></p>
+<ol start="7">
+<li>
+<p>Open the <strong>Graph View</strong> tab and expand the <strong>Position</strong> graph. Generate edge swipes by starting a touchdown event near the edge of the touchpad and swiping toward the center before lifting off</p>
+</li>
+<li>
+<p>Halt the tuner by pressing <strong>Stop</strong></p>
+</li>
+</ol>
+<p><img src="assets/images/halt_tuner_comms.png" alt="CAPSENSE Tuner control for stopping communication with the CSX touchpad" style="width:400px; height:auto; display:block; margin:0 auto;"></p>
+<ol start="9">
+<li>Adjust the view of the position graph, so that it is easier to see the position data. Use the mouse scroll wheel to zoom, disable the <strong>Auto scale Y</strong> feature, and then set the <strong>Range: from</strong> 0 to 260</li>
+</ol>
+<p><img src="assets/images/csx_touchpad_position_graph.png" alt="CAPSENSE Tuner Position graph showing CSX touchpad coordinates" style="width:1200px; height:auto; display:block; margin:0 auto;"></p>
+<ol start="10">
+<li>Observe the reported X and Y positions to calculate the <strong>Edge size</strong> and <strong>Minimum edge distance</strong> parameters. The previous image shows a touchdown at coordinates (118, 249) and a lift-off at (127, 86). An <strong>Edge size</strong> of 7 would work in this case, but use 20 for a conservative setting. The distance traveled in the Y direction is 163, so set the <strong>Minimum edge distance</strong> to 75</li>
+</ol>
+<p><img src="assets/images/setting_edge_swipe_parameters.png" alt="CAPSENSE Configurator fields for setting edge-swipe parameters" style="width:400px; height:auto; display:block; margin:0 auto;"></p>
+<ol start="11">
+<li>
+<p>Open the <strong>View</strong> menu in the <strong>CAPSENSE&trade; Tuner</strong>, and then select <strong>Gesture Event History</strong> and <strong>Gesture Monitor</strong></p>
+</li>
+<li>
+<p>Start the <strong>Gesture Event History</strong>, generate an edge swipe gesture, and observe the log</p>
+</li>
+</ol>
+<p><img src="assets/images/edge_swipe_gesture_event_history_log.png" alt="CAPSENSE Tuner gesture event history showing an edge swipe" style="width:400px; height:auto; display:block; margin:0 auto;"></p>
+<ol start="13">
+<li>Observe the gestures in real time in the <strong>Gesture Monitor</strong></li>
+</ol>
+<p><img src="assets/gifs/gesture_monitor_edge_swipe.gif" alt="Gesture Monitor scrolling right" style="width:800px; height:auto; display:block; margin:0 auto;"></p>
+<hr />
+<h3 id="expected-results">Expected results<a class="headerlink" href="#expected-results" title="Permanent link">&para;</a></h3>
+<p><em>CAPSENSE&trade; Tuner</em><em> should report the one-finger edge swipe gesture, which should also appear in </em><em>Gesture Monitor</em>*. Use the position graph and Gesture Event History to verify the result rather than relying only on the live touch indicator.</p>
+<p>The example interaction provides the following tuning evidence:</p>
+<ul>
+<li>Touchdown: approximately <code>(118, 249)</code></li>
+<li>Lift-off: approximately <code>(127, 86)</code></li>
+<li>Distance from the bottom edge: approximately 7 coordinate units</li>
+<li>Inward movement: <code>249 - 86 = 163</code> coordinate units</li>
+<li>Edge angle: <span class="arithmatex">\(\tan^{-1}(9 / 163) \approx 3.2\)</span> degrees, measured from the inward direction</li>
+</ul>
+<p>The resulting starting parameter set is:</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Starting value</th>
+<th>Reasoning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Edge size</td>
+<td>20 coordinate units</td>
+<td>Includes the example touchdown with margin while limiting accidental edge activation</td>
+</tr>
+<tr>
+<td>Minimum edge distance</td>
+<td>75 coordinate units</td>
+<td>The example travels 163 units, providing more than a two-to-one movement margin</td>
+</tr>
+<tr>
+<td>Maximum edge angle</td>
+<td>45 degrees</td>
+<td>Accepts the approximately 3.2-degree example while allowing a moderate diagonal swipe</td>
+</tr>
+</tbody>
+</table>
+<p>Repeat the gesture from all four edges and at different speeds. During tuning, observe the following behaviors:</p>
+<ul>
+<li>False positives: reduce <strong>Edge size</strong> or increase <strong>Minimum edge distance</strong> when ordinary touches near an edge are classified as swipes</li>
+<li>Missed edge swipes: increase <strong>Edge size</strong>, reduce <strong>Minimum edge distance</strong>, or increase <strong>Maximum edge angle</strong> when an intentional swipe is not reported</li>
+<li>Poor direction selectivity: reduce <strong>Maximum edge angle</strong> when diagonal movement is incorrectly accepted as an edge swipe</li>
+<li>Wake On Touch behavior: compare edge-swipe detection in active mode and WOT mode. Quick gestures may be missed when the low-power widget, scan interval, threshold, or debounce settings delay the first valid touch or filter the movement</li>
+</ul>
+<p>Determine the final touchpad parameter from repeated results rather than from one interaction. Tune the low-power widget and WOT settings together, then verify that edge swipes remain responsive without creating unintended wake events. Test short, long, diagonal, and slow swipes near each edge to confirm the balance between responsiveness, false-positive rejection, direction selectivity, and low-power behavior.</p>
+<h2 id="lab-3-configuring-firmware-for-wear-detection">Lab 3: Configuring firmware for wear detection<a class="headerlink" href="#lab-3-configuring-firmware-for-wear-detection" title="Permanent link">&para;</a></h2>
+<h3 id="objective_2">Objective<a class="headerlink" href="#objective_2" title="Permanent link">&para;</a></h3>
+<p>In this lab, you will modify the firmware on the PSOC&trade; 4000T prototyping kit to enable power-on touch detection and temperature compensation. These firmware-based algorithms are critical for reliable wear-detection applications.</p>
+<h3 id="capsensetm-wear-detection">CAPSENSE&trade; wear detection<a class="headerlink" href="#capsensetm-wear-detection" title="Permanent link">&para;</a></h3>
+<p>Wear detection allows users to interact with various wearable electronic devices and enables devices to detect the presence of human body with or without physical contact. It can be used to switch the mode of the device based on whether or not the user is currently wearing the device. This makes wear detection an attractive feature for wearable applications such as over-ear headphones, on-ear headphones, in-ear headphones, smart watches, fitness bands, smart glasses, smart rings, and so on.</p>
+<p>Designing a CAPSENSE&trade; wear-detection sensor requires careful attention to layout and design guidelines to maximize signal strength. In this lab, you will focus on two primary aspects of wearable design: power-on wear detection and temperature compensation.</p>
+<h3 id="project-creation_2">Project creation<a class="headerlink" href="#project-creation_2" title="Permanent link">&para;</a></h3>
+<ol>
+<li>
+<p><span id="step1-workspace-creation"></span>Launch the <strong>Project Creator</strong> from the <strong>ModusToolbox&trade; Dashboard</strong></p>
+</li>
+<li>
+<p>Select the <strong>CY8CPROTO-040T</strong> BSP under the <strong>PSOC&trade; 4 BSPs</strong>, and then click <strong>Next</strong></p>
+</li>
+</ol>
+<p><img src="assets/images/selecting_the_psoc_4000t_bsp.png" alt="Project Creator BSP Selection" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="3">
+<li>Click <strong>Next</strong> to proceed to the application selection menu. Select the <strong>MSCLP Low Power Proximity</strong> under the Sensing section by clicking the <strong>checkbox</strong> near the application, and then click <strong>Create</strong></li>
+</ol>
+<p><img src="assets/images/select_the_msclp_low_power_proximity_application.png" alt="Project Creator example code creation" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="4">
+<li>Clicking <strong>Create</strong> creates a new project under the <strong>Application root path</strong>, in a folder with the given project name. Navigate to the project directory, and find the <strong>.code-workspace</strong> file and open it with Microsoft Visual Studio Code</li>
+</ol>
+<p><img src="assets/images/proximity_vscode_workspace_file.png" alt="VSCODE workspace file after project creation" style="width:700px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="5">
+<li>Once the project is open in Microsoft Visual Studio Code, ensure that the <strong>ModusToolbox&trade; for VS Code</strong> extension is installed. When the extension is running, it will appear in the main panel</li>
+</ol>
+<p><img src="assets/images/proximity_vscode_modustoolbox_extension.png" alt="ModusToolbox for VS Code extension panel in the project workspace" style="width:1200px; height:auto; display:block; margin:0 auto;" /></p>
+<p><br></p>
+<blockquote>
+<p><strong>Note:</strong> VS Code may launch the workspace in <strong>Restricted Mode</strong>. If this happens, locate the blue ribbon below the taskbar indicating <strong>Restricted Mode</strong> and select <strong>Manage</strong>. A <strong>Workspace Trust</strong> window pops up. Select <strong>Trust</strong> and close the window. The workspace will refresh and the ModusToolbox&trade; for VS Code extension will display after a brief delay.</p>
+</blockquote>
+<p><img src="assets/images/restricted_mode.png" alt="VS Code extension prompting to fix tasks and settings" style="width:1000px; height:auto; display:block; margin:0 auto;" /></p>
+<blockquote>
+<p><strong>Note:</strong> The ModusToolbox&trade; for VS Code extension may display buttons indicating that the VS Code tasks and settings need to be updated. Simply click the buttons to correct the issues. This is a minor version mismatch between the ModusToolbox&trade; tools and the VS Code extension and does not affect functionality.</p>
+</blockquote>
+<p><img src="assets/images/vscode_fix_tasks_settings_prompt.png" alt="VS Code extension prompting to fix tasks and settings" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+<hr />
+<h3 id="enable-the-reference-sensor">Enable the reference sensor<a class="headerlink" href="#enable-the-reference-sensor" title="Permanent link">&para;</a></h3>
+<p>This lab uses the temperature reference sensor (TRS) as the power-on wear detection (POWD) reference. The same sensor therefore supports both temperature compensation and power-on wear detection. Use the <strong>CAPSENSE&trade; Configurator</strong> to add the reference sensor and configure it for low-power wear detection.</p>
+<ol>
+<li>From the <strong>ModusToolbox&trade; for VS Code</strong> extension panel, launch the <strong>CAPSENSE&trade; Configurator</strong></li>
+</ol>
+<p><img src="assets/images/launching_capsense_configurator_from_modustoolbox_vscode_extension.png" alt="Launching CAPSENSE Configurator from ModusToolbox for VS Code extension" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="2">
+<li>In the <strong>Basic</strong> tab, under <strong>CSD Settings</strong> &gt; <strong>Widgets</strong>, add a new <strong>Proximity</strong> widget to represent the reference sensor. Assign it a distinct name, such as <code>RefSensor0</code>, to avoid confusion with the wear-detect sensor widget. Rename the initial proximity sensor to <code>WearDetectSensor0</code> to align with the naming convention</li>
+</ol>
+<p><img src="assets/images/adding_reference_sensor.png" alt="CAPSENSE Configurator dialog for adding a reference Proximity widget" style="width:200px; height:auto; display:block; margin:0 auto;" /></p>
+<p><br/></p>
+<p><img src="assets/images/naming_wear_and_reference_sensor.png" alt="CAPSENSE Configurator showing the WearDetectSensor0 and RefSensor0 widget names" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="3">
+<li>
+<p>In the <strong>Advanced</strong> &gt; <strong>CSD Settings</strong> tab, reduce the <strong>Total shield count</strong> from 10 to 9. This project sets all unused CAPSENSE&trade; pins to shield by default. One of the CSX button electrodes will be used as a reference sensor, so update the pin mapping in the next step
+<img src="assets/images/reducing_shield_count.png" alt="CAPSENSE Configurator CSD settings with the total shield count reduced to 9" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+</li>
+<li>
+<p>In the <strong>Scan Configuration</strong>, change both widget pin assignments from the default large loop electrode. Assign <code>WearDetectSensor0</code> to P4.0, the EVK CSD button pin, and <code>RefSensor0</code> to P2.1, a separate reference-sensor pin. The <strong>Shield2</strong> through <strong>Shield8</strong> pins also need to be updated</p>
+</li>
+</ol>
+<p><img src="assets/images/wear_detect_pin_map_update.png" alt="CAPSENSE Configurator scan configuration showing the wear and reference sensor pin assignments" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="5">
+<li>Navigate to the <strong>Advanced</strong> &gt; <strong>Widget Details</strong> tab and update the reference sensor widget's <strong>Sense clock divider</strong> and <strong>Number of sub-conversions</strong> to match the wear sensor settings</li>
+</ol>
+<p><img src="assets/images/set_reference_sensor_settings.png" alt="CAPSENSE Configurator widget details for matching reference sensor settings" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="6">
+<li>In the same tab, set the <strong>Proximity touch threshold</strong> and <strong>Proximity threshold</strong> to <strong>65535</strong> so that the baseline always tracks the raw counts and a proximity or touch is never reported</li>
+</ol>
+<p><img src="assets/images/setting_reference_sensor_thresholds.png" alt="CAPSENSE Configurator showing the reference sensor threshold values set to 65535" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="7">
+<li>In the <strong>Advanced</strong> &gt; <strong>General</strong> tab, enable the self-test library to measure the absolute capacitance of each sensor</li>
+</ol>
+<p><img src="assets/images/enabling_self_test_library.png" alt="CAPSENSE Configurator General settings with the self-test library enabled" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="8">
+<li>Click <strong>Save</strong>, and then close the <strong>CAPSENSE&trade; Configurator</strong> to regenerate the <code>cycfg_capsense</code> configuration files</li>
+</ol>
+<h3 id="add-calibration-value-storage">Add calibration value storage<a class="headerlink" href="#add-calibration-value-storage" title="Permanent link">&para;</a></h3>
+<p>During factory calibration, measure the absolute capacitance of the wear-detection and reference sensors and store the results in non-volatile memory. These values are the baseline inputs for power-on wear detection and temperature compensation.</p>
+<ol>
+<li>Launch the <strong>Library Manager</strong> from the <strong>ModusToolbox&trade; for VS Code extension</strong> by clicking on the <strong>Configure Middleware</strong></li>
+</ol>
+<p><img src="assets/images/launch_library_manager.png" alt="ModusToolbox for VS Code panel showing the Configure Middleware button" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="2">
+<li>Click <strong>Add Library</strong></li>
+</ol>
+<p><img src="assets/images/library_manager_add_library.png" alt="Library Manager window with the Add Library button" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="3">
+<li>Search for <strong>eeprom</strong>, select the library, and then click <strong>OK</strong></li>
+</ol>
+<p><img src="assets/images/enabling_eeprom_library.png" alt="Library Manager search results for the eeprom library" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="4">
+<li>Click <strong>Update</strong> to update the project libraries. Once the update is complete, close the <strong>Library Manager</strong></li>
+</ol>
+<p><img src="assets/images/library_manager_update.png" alt="Library Manager window for updating project libraries" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="5">
+<li>
+<p>Add the <strong>eeprom.c</strong> and <strong>eeprom.h</strong> source files from the <a href="https://github.com/Infineon/mtb-training-psoc-4-msclp-advanced-widgets/tree/main/Lab_Solutions/lab_3_wear_detection"><strong>Lab_Solutions/lab_3_wear_detection</strong></a> folder</p>
+</li>
+<li>
+<p>Add the <strong>EM_EEPROM</strong> component to the makefile</p>
+</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="nv">COMPONENTS</span><span class="o">=</span>APP<span class="w"> </span>EM_EEPROM
+</code></pre></div>
+<ol start="7">
+<li>Include the header file in the main source file</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="cp">#include</span><span class="w"> </span><span class="cpf">"eeprom.h"</span>
+</code></pre></div>
+<ol start="8">
+<li>Add the reusable wear-detection helper module</li>
+</ol>
+<p>A reusable <code>capsense_wear_detect</code> module is provided in the lab solution to allow the focus to remain on the firmware behavior instead of copying and pasting a large block of helper functions into <code>main.c</code>. Add the module files from the <a href="https://github.com/Infineon/mtb-training-psoc-4-msclp-advanced-widgets/tree/main/Lab_Solutions/lab_3_wear_detection"><strong>Lab_Solutions/lab_3_wear_detection</strong></a> folder:</p>
+<ul>
+<li><code>capsense_wear_detect.h</code></li>
+<li><code>capsense_wear_detect.c</code></li>
+</ul>
+<p>Then include the header in the project source:</p>
+<div class="highlight"><pre><span></span><code><span class="cp">#include</span><span class="w"> </span><span class="cpf">"capsense_wear_detect.h"</span>
+</code></pre></div>
+<blockquote>
+<p><strong>Note:</strong> The module contains the BIST measurement, calibration initialization, power-on wear decision, and the temperature-reference compensation helpers that were previously embedded directly in <code>main.c</code>.</p>
+</blockquote>
+<ol start="9">
+<li>Add the calibration variables to the <code>main</code> function and initialize them after CAPSENSE&trade; is set up</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">cy_rslt_t</span><span class="w"> </span><span class="n">result</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">capsense_state_timeout</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">interruptStatus</span><span class="p">;</span>
+
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">wear_detect_cap_fF</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0u</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">reference_cap_fF</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0u</span><span class="p">;</span>
+
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="n">wear_detected</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">false</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="n">wear_detection_valid</span><span class="p">;</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="w">    </span><span class="cm">/* Initialize MSC CAPSENSE */</span>
+<span class="w">    </span><span class="n">initialize_capsense</span><span class="p">();</span>
+
+<span class="w">    </span><span class="cm">/* Capture calibration before entering the normal scan state machine. */</span>
+<span class="w">    </span><span class="n">wear_detection_valid</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">capsense_wear_detect_init_calibration_values</span><span class="p">(</span>
+<span class="w">        </span><span class="o">&amp;</span><span class="n">wear_detect_cap_fF</span><span class="p">,</span>
+<span class="w">        </span><span class="o">&amp;</span><span class="n">reference_cap_fF</span><span class="p">);</span>
+</code></pre></div>
+<ol start="10">
+<li>Review the module API and answer the following questions:</li>
+</ol>
+<ul>
+<li>What is the purpose of the factory calibration values stored in EEPROM?</li>
+<li>Why are the wear and reference capacitance values captured with the self-test (BIST) measurement instead of a normal CAPSENSE&trade; scan?</li>
+<li>Why must <code>capsense_wear_detect_init_calibration_values()</code> run after <code>initialize_capsense()</code> but before the scan state machine starts?</li>
+<li>How does the firmware decide whether to measure new calibration values or read the previously stored ones, and what happens to those stored values when the device is reprogrammed?</li>
+</ul>
+<h3 id="add-power-on-wear-detection">Add power-on wear detection<a class="headerlink" href="#add-power-on-wear-detection" title="Permanent link">&para;</a></h3>
+<p>At startup, load the factory calibration values, measure the current sensor capacitance, compensate the wear-sensor value using the reference sensor, and determine whether the device is already being worn.</p>
+<p>The following formulas calculate the <code>RSCp-ratio</code>, compensated <code>SenseCap_Cur</code>, and its associated variable. The <code>Ktemp-ratio</code> in the firmware implementation of the TRS algorithm is calculated using raw count values. In this context, the <code>RSCp-ratio</code> is based on reference sensor capacitance (<code>Cp</code>) measurements.</p>
+<div class="arithmatex">\[
+\mathrm{RSCp\text{-}ratio} = 1.0 + \mathrm{tccf\_cp} \times \frac{\mathrm{ref\_cp\_value} - \mathrm{ref\_base\_cp\_val}}{\mathrm{ref\_base\_cp\_val}}
+\quad (3)
+\]</div>
+<div class="arithmatex">\[
+\mathrm{Adjusted\ WearSensCap} = \mathrm{WearSensCap} \times \mathrm{RSCp\text{-}ratio}
+\quad (4)
+\]</div>
+<ul>
+<li><code>tccf_cp</code>: Temperature compensation correction factor for Cp compensation</li>
+<li><code>ref_cp_value</code>: Reference sensor capacitance (Cp)</li>
+<li><code>ref_base_cp_val</code>: Reference sensor baseline capacitance (Cp)</li>
+<li><code>WearSensCap</code>: Sensor capacitance (Cp)</li>
+<li><code>RSCp-ratio</code>: Temperature reference sensor Cp ratio</li>
+</ul>
+<blockquote>
+<p><strong>Implementation note:</strong> The firmware recalculates <code>RSCp-ratio</code> after every reference-sensor BIST measurement while in the <code>POWER_ON_WEAR</code> state, using the current and factory-calibrated reference-sensor capacitance values with <code>WEAR_DETECTION_TCCF_CP</code>. This compensates the power-on wear decision for temperature and common-mode drift. Active-mode scans use <code>reference_ktemp_ratio()</code> instead. No fixed <code>rscp_ratio</code> training default is used.</p>
+</blockquote>
+<p>The recommended approach is to use the reusable <code>capsense_wear_detect</code> module for the low-level helper functions and keep the lab focused on the application-level integration in <code>main.c</code>.</p>
+<ol>
+<li>Add the <code>POWER_ON_WEAR</code> application state and the startup wear flag</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="cm">/*****************************************************************************</span>
+<span class="cm"> * Finite state machine states for device operating states</span>
+<span class="cm"> *****************************************************************************/</span>
+
+<span class="k">typedef</span><span class="w"> </span><span class="k">enum</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">ACTIVE_MODE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x01u</span><span class="p">,</span><span class="w">    </span><span class="cm">/* Active mode - All the sensors are scanned in this state</span>
+<span class="cm">     * with highest refresh rate */</span>
+<span class="w">    </span><span class="n">ALR_MODE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x02u</span><span class="p">,</span><span class="w">       </span><span class="cm">/* Active-Low Refresh Rate (ALR) mode - All the sensors are</span>
+<span class="cm">     * scanned in this state with low refresh rate */</span>
+<span class="w">    </span><span class="n">WOT_MODE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x03u</span><span class="p">,</span><span class="w">        </span><span class="cm">/* Wake on Touch (WoT) mode - Low Power sensors are scanned</span>
+<span class="cm">     * in this state with lowest refresh rate */</span>
+<span class="w">    </span><span class="n">POWER_ON_WEAR</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x04u</span><span class="w">   </span><span class="cm">/* Power-on wear decision and continuous compensation */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">APPLICATION_STATE</span><span class="p">;</span>
+</code></pre></div>
+<ol start="2">
+<li>After CAPSENSE&trade; initialization completes, evaluate the startup wear condition</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="n">wear_detection_valid</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">capsense_wear_detect_init_calibration_values</span><span class="p">(</span>
+<span class="w">    </span><span class="o">&amp;</span><span class="n">wear_detect_cap_fF</span><span class="p">,</span>
+<span class="w">    </span><span class="o">&amp;</span><span class="n">reference_cap_fF</span><span class="p">);</span>
+
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">wear_detection_valid</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">wear_detection_valid</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">capsense_wear_detect_power_on_wear_detection</span><span class="p">(</span>
+<span class="w">        </span><span class="n">wear_detect_cap_fF</span><span class="p">,</span>
+<span class="w">        </span><span class="n">reference_cap_fF</span><span class="p">,</span>
+<span class="w">        </span><span class="o">&amp;</span><span class="n">wear_detected</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">wear_detection_valid</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="o">!</span><span class="n">wear_detected</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">capsense_state</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">WOT_MODE</span><span class="p">;</span>
+<span class="w">    </span><span class="n">capsense_state_timeout</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ALR_MODE_TIMEOUT</span><span class="p">;</span>
+<span class="w">    </span><span class="n">capsense_wear_detect_initialize_active_baselines_after_scan</span><span class="p">();</span>
+<span class="p">}</span>
+<span class="k">else</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">capsense_state</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">POWER_ON_WEAR</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="cp">#if ENABLE_PWM_LED</span>
+<span class="n">led_control</span><span class="p">();</span>
+<span class="cp">#endif</span>
+</code></pre></div>
+<ol start="3">
+<li>Configure the MSCLP timer for the selected initial state. This should replace the <strong>Cy_CapSense_ConfigureMsclpTimer</strong> API call just before entering the infinite for loop</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">capsense_state</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">WOT_MODE</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">Cy_CapSense_ConfigureMsclpTimer</span><span class="p">(</span><span class="n">ALR_MODE_TIMER</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">cy_capsense_context</span><span class="p">);</span>
+<span class="p">}</span>
+<span class="k">else</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">Cy_CapSense_ConfigureMsclpTimer</span><span class="p">(</span><span class="n">ACTIVE_MODE_TIMER</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">cy_capsense_context</span><span class="p">);</span>
+<span class="p">}</span>
+</code></pre></div>
+<ol start="4">
+<li>Update the state machine so that the <code>POWER_ON_WEAR</code> path continues to re-check the compensated wear condition until it clears</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="k">case</span><span class="w"> </span><span class="no">POWER_ON_WEAR</span><span class="p">:</span>
+<span class="w">    </span><span class="n">wear_detection_valid</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">capsense_wear_detect_power_on_wear_detection</span><span class="p">(</span>
+<span class="w">        </span><span class="n">wear_detect_cap_fF</span><span class="p">,</span>
+<span class="w">        </span><span class="n">reference_cap_fF</span><span class="p">,</span>
+<span class="w">        </span><span class="o">&amp;</span><span class="n">wear_detected</span><span class="p">);</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">wear_detection_valid</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="o">!</span><span class="n">wear_detected</span><span class="p">)</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="n">capsense_wear_detect_initialize_active_baselines_after_scan</span><span class="p">();</span>
+<span class="w">        </span><span class="n">capsense_state</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ACTIVE_MODE</span><span class="p">;</span>
+<span class="w">        </span><span class="n">capsense_state_timeout</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ACTIVE_MODE_TIMEOUT</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="cp">#if ENABLE_PWM_LED</span>
+<span class="w">    </span><span class="n">led_control</span><span class="p">();</span>
+<span class="w">    </span><span class="cp">#endif</span>
+<span class="w">    </span><span class="k">break</span><span class="p">;</span>
+</code></pre></div>
+<ol start="5">
+<li>Update the LED behavior so the LED remains on while the startup wear condition is active</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="cm">/*******************************************************************************</span>
+<span class="cm"> * Function Name: led_control</span>
+<span class="cm"> ********************************************************************************</span>
+<span class="cm"> * Summary:</span>
+<span class="cm"> *  Control LED2(CYBSP_USER_LED) in the kit to show the touch status</span>
+<span class="cm"> *  LED2 turns ON when a touch is detected</span>
+<span class="cm"> *******************************************************************************/</span>
+<span class="kt">void</span><span class="w"> </span><span class="nf">led_control</span><span class="p">()</span>
+<span class="p">{</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">POWER_ON_WEAR</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">capsense_state</span><span class="p">)</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="n">Cy_GPIO_Write</span><span class="p">(</span><span class="n">CYBSP_USER_LED_PORT</span><span class="p">,</span><span class="w"> </span><span class="n">CYBSP_USER_LED_NUM</span><span class="p">,</span><span class="w"> </span><span class="n">CYBSP_LED_ON</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">TOUCH_STATE</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">Cy_CapSense_IsProximitySensorActive</span><span class="p">(</span>
+<span class="w">                                </span><span class="n">CY_CAPSENSE_WEARDETECTSENSOR0_WDGT_ID</span><span class="p">,</span>
+<span class="w">                                </span><span class="n">CY_CAPSENSE_WEARDETECTSENSOR0_SNS0_ID</span><span class="p">,</span>
+<span class="w">                                </span><span class="o">&amp;</span><span class="n">cy_capsense_context</span><span class="p">))</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="n">Cy_GPIO_Write</span><span class="p">(</span><span class="n">CYBSP_USER_LED_PORT</span><span class="p">,</span><span class="w"> </span><span class="n">CYBSP_USER_LED_NUM</span><span class="p">,</span><span class="w"> </span><span class="n">CYBSP_LED_ON</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="k">else</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="n">Cy_GPIO_Write</span><span class="p">(</span><span class="n">CYBSP_USER_LED_PORT</span><span class="p">,</span><span class="w"> </span><span class="n">CYBSP_USER_LED_NUM</span><span class="p">,</span><span class="w"> </span><span class="n">CYBSP_LED_OFF</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</code></pre></div>
+<ol start="6">
+<li>Program the device using the <strong>ModusToolbox&trade; for VS Code extension</strong></li>
+</ol>
+<p><img src="assets/images/wear_detect_programming.png" alt="ModusToolbox for VS Code panel for programming the wear-detection device" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="7">
+<li>
+<p>Ensure that <strong>J6</strong> is in the <strong>USER BTN</strong> configuration. After the programming step completes, press and hold the reset button and <strong>USER BTN</strong>, then release the reset button to initiate calibration</p>
+</li>
+<li>
+<p>Generate a touch on the <strong>CSB1</strong> electrode and observe that <strong>LED3</strong> is illuminated. Continue generating the touch while pressing and releasing the reset button. <strong>LED3</strong> will turn off briefly while the device resets, but will turn back on as long as a touch (wear) is detected on the <strong>CSB1</strong> sensor</p>
+</li>
+</ol>
+<p><img src="assets/images/cy8cproto_040t_led_3.png" alt="LED 3 on the CY8CPROTO-040T kit" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="9">
+<li>Open the <strong>CAPSENSE&trade; Tuner</strong> from the <strong>ModusToolbox&trade; for VS Code extension</strong></li>
+</ol>
+<p><img src="assets/images/launching_capsense_tuner_from_modustoolbox_vscode_extension.png" alt="ModusToolbox for VS Code panel for launching the CAPSENSE Tuner" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="10">
+<li>Confirm the communication settings</li>
+</ol>
+<p><img src="assets/images/wear_detect_tuner_com_settings.png" alt="tuner settings" style="width:800px; height:auto; display:block; margin:0 auto;"></p>
+<ol start="11">
+<li>If you generate the wear condition (<strong>DON</strong>) during a board reset, then connect to the device and begin streaming, observe that the reported <strong>raw count</strong> corresponds to the measured capacitance. Once the wear condition (<strong>DOFF</strong>) is removed, the device switches to normal <strong>raw count</strong> reporting</li>
+</ol>
+<p><img src="assets/images/power_on_wear_detection_in_tuner.png" alt="CAPSENSE Tuner showing power-on wear detection measurements" style="width:1200px; height:auto; display:block; margin:0 auto;" /></p>
+<p>Reference implementation: <a href="https://github.com/Infineon/mtb-training-psoc-4-msclp-advanced-widgets/tree/main/Lab_Solutions/lab_3_wear_detection/power_on_wear_detect_only_main_source_file/main.c"><strong>main.c: power-on wear detection</strong></a></p>
+<h3 id="guided-questions">Guided questions<a class="headerlink" href="#guided-questions" title="Permanent link">&para;</a></h3>
+<p>Use the module API to answer these questions before moving to the final temperature-compensation step:</p>
+<ol>
+<li>Which function calculates the <code>RSCp-ratio</code> and why is it different from the active-mode <code>Ktemp-ratio</code> calculation?</li>
+<li>Why does the startup logic use <code>POWER_ON_WEAR</code> until the compensated wear measurement clears the detection threshold?</li>
+<li>What happens if the reference sensor drifts but the wear sensor does not? Why is the module compensating with the reference value?</li>
+<li>Why do the Tuner values show the adjusted capacitance, baseline capacitance, and diff count instead of the raw uncorrected values during the startup decision?</li>
+</ol>
+<h3 id="optional-challenge">Optional challenge<a class="headerlink" href="#optional-challenge" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Challenge:</strong> Experiment with the power-on wear decision in the provided <code>capsense_wear_detect</code> module. At this point in the lab only the startup path is implemented, so every observation is made by creating a wear condition on <strong>CSB1</strong> and then resetting the device with the reset button. Change one parameter at a time, repeat the reset test, and record when the device reports <strong>DON</strong> at power-on and when it later clears to <strong>DOFF</strong>.</p>
+<p>The module makes the startup decision with two thresholds:</p>
+<ul>
+<li><strong>DON</strong> at power-on when the adjusted capacitance exceeds <code>wear_detect_cap_fF + WEAR_DETECTION_THRESHOLD_MARGIN_FF + hysteresis</code></li>
+<li><strong>DOFF</strong> afterwards when the adjusted capacitance falls below <code>wear_detect_cap_fF + WEAR_DETECTION_THRESHOLD_MARGIN_FF - hysteresis</code></li>
+</ul>
+<p>where <code>hysteresis</code> is <code>WEAR_DETECTION_THRESHOLD_MARGIN_FF * WEAR_DETECTION_HYSTERESIS_RATIO</code>. With the default values the hysteresis is 10 fF, so <strong>DON</strong> is evaluated at <code>wear_detect_cap_fF + 110</code> and <strong>DOFF</strong> at <code>wear_detect_cap_fF + 90</code>.</p>
+<blockquote>
+<p><strong>Note:</strong> The hysteresis is derived from the margin, so changing <code>WEAR_DETECTION_THRESHOLD_MARGIN_FF</code> shifts both decision points and rescales the hysteresis at the same time. Only <code>WEAR_DETECTION_HYSTERESIS_RATIO</code> changes the separation between the two thresholds on its own.</p>
+<p><strong>Note:</strong> The startup wear behavior can only be observed by holding a wear condition on <strong>CSB1</strong> while pressing and releasing the reset button. There is no way to observe the power-on reference compensation without forcing that wear state during reset. Remember that the calibration values must be recaptured after every programming step.</p>
+<p><strong>Note:</strong> <code>POWER_ON_WEAR</code> is entered only at startup. Once the condition clears, the firmware moves to <code>ACTIVE_MODE</code> and does not return, so each reset gives you exactly one <strong>DON</strong> decision and one <strong>DOFF</strong> transition to observe.</p>
+</blockquote>
+<p>The goal is not to find a single perfect value, but to observe how each parameter shifts the <strong>DON</strong> and <strong>DOFF</strong> decision points and to draw a conclusion from the trend.</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Trial</th>
+<th>Parameter changed</th>
+<th>Initial value</th>
+<th>Change to try</th>
+<th>What to observe</th>
+<th>Observed result</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><code>WEAR_DETECTION_TCCF_CP</code></td>
+<td><code>-0.25f</code></td>
+<td>Set to <code>0.0f</code></td>
+<td>DON at reset, then the DOFF transition</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>WEAR_DETECTION_TCCF_CP</code></td>
+<td><code>-0.25f</code></td>
+<td>Set to <code>-1.0f</code></td>
+<td>DON at reset, then the DOFF transition</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>WEAR_DETECTION_THRESHOLD_MARGIN_FF</code></td>
+<td><code>100.0f</code></td>
+<td>Increase in steps</td>
+<td>The value at which DON is no longer detected at reset</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td><code>WEAR_DETECTION_HYSTERESIS_RATIO</code></td>
+<td><code>0.10f</code></td>
+<td>Increase in steps</td>
+<td>How much of the wear must be removed before the device clears to DOFF</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>For trials 3 and 4, work upward in steps rather than jumping straight to a large value. The value at which the behavior changes is itself the measurement you are after.</p>
+<blockquote>
+<p><strong>Note:</strong> The <strong>LED3</strong> only reports the final DON/DOFF result. Connecting the <strong>CAPSENSE&trade; Tuner</strong> and streaming makes every trial much easier to interpret, because during <code>POWER_ON_WEAR</code> the wear sensor reports the adjusted capacitance, the calibration baseline, and the difference count. You can watch how close each measurement sits to the threshold instead of inferring it from the LED alone.</p>
+</blockquote>
+<p>Use the table to compare how each value shifts the startup decision. Add a short conclusion describing which direction made the power-on wear condition easier to latch at reset and which made it harder to clear afterwards.</p>
+<p>This challenge is intended to make the trainee reason about the power-on wear decision and the effect of parameter changes instead of simply calling a finished library function.</p>
+<h3 id="add-temperature-reference-compensation">Add temperature reference compensation<a class="headerlink" href="#add-temperature-reference-compensation" title="Permanent link">&para;</a></h3>
+<p>The following formulas calculate the <code>Ktemp-ratio</code>, adjusted <code>SensRC</code>, and their associated variables.</p>
+<div class="arithmatex">\[
+\mathrm{Ktemp\text{-}ratio} = 1.0 + \mathrm{tccf} \times \frac{\mathrm{ref\_rawcounts} - \mathrm{ref\_bsln}}{\mathrm{ref\_bsln}}
+\quad (1)
+\]</div>
+<div class="arithmatex">\[
+\mathrm{Adjusted\ SensRC} = \mathrm{SensDiffCnt} \times \mathrm{Ktemp\text{-}ratio}
+\quad (2)
+\]</div>
+<ul>
+<li><code>tccf</code>: Temperature compensation correction factor</li>
+<li><code>ref_rawcounts</code>: Reference sensor raw counts</li>
+<li><code>ref_bsln</code>: Reference sensor baseline</li>
+<li><code>SensDiffCnt</code>: Sensor difference count</li>
+</ul>
+<blockquote>
+<p><strong>Implementation note:</strong> Equation (2) is written in the <strong>difference-count</strong> domain. <code>SensDiffCnt</code> is already <code>raw - bsln</code>, so the equation consumes a difference count and returns a difference count. The firmware works in the <strong>raw-count</strong> domain instead, because the correction is injected into the middle of the processing pipeline, before the baseline and difference counts have been calculated. <code>process_active_widgets_with_ktemp()</code> therefore scales the deviation and adds the baseline back, so that a valid raw count can be written into <code>CY_CAPSENSE_WEARDETECTSENSOR0_SNS0_RAW0_VALUE</code> for the remaining pipeline stages to consume:</p>
+<div class="arithmatex">\[
+\mathrm{Adjusted\ Raw} = \mathrm{bsln} + (\mathrm{raw} - \mathrm{bsln}) \times \mathrm{Ktemp\text{-}ratio}
+\]</div>
+<p>The two forms express the same correction and differ only in which quantity they return. Dropping the <code>bsln</code> term here would overwrite a raw count of tens of thousands with a difference of a few hundred, which the baseline algorithm would then read as a collapse of the signal.</p>
+</blockquote>
+<p>The recommended approach is to reuse the same <code>capsense_wear_detect</code> module for the temperature-compensation helper functions and keep the exercise focused on the application call sites in <code>main.c</code>.</p>
+<ol>
+<li>In the active and ALR scan path, call the compensation helper after the scan completes and before widget status is checked. Ensure that you delete the 'Cy_CapSense_ProcessAllWidgets()' API</li>
+</ol>
+<div class="highlight"><pre><span></span><code><span class="n">capsense_wear_detect_process_active_widgets_with_ktemp</span><span class="p">();</span>
+
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">Cy_CapSense_IsAnyWidgetActive</span><span class="p">(</span><span class="o">&amp;</span><span class="n">cy_capsense_context</span><span class="p">))</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">capsense_state_timeout</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ACTIVE_MODE_TIMEOUT</span><span class="p">;</span>
+</code></pre></div>
+<ol start="2">
+<li>
+<p>Program the device</p>
+</li>
+<li>
+<p>Ensure that <strong>J6</strong> is in the <strong>USER BTN</strong> configuration. After programming step completes, press and hold the reset button and <strong>USER BTN</strong>, then release the reset button to initiate the calibration</p>
+</li>
+</ol>
+<blockquote>
+<p><strong>Note:</strong> Repeat this step any time the device is reprogrammed because the emulated EEPROM is erased during programming.</p>
+</blockquote>
+<ol start="4">
+<li>
+<p>Generate a touch on the <strong>CSB1</strong> electrode and observe that the <strong>LED3</strong> is illuminated. Continue generating the touch while pressing and releasing the reset button. <strong>LED3</strong> briefly turns off during reset and turns on again while the <strong>CSB1</strong> sensor detects a touch (wear condition)</p>
+</li>
+<li>
+<p>Open the <strong>CAPSENSE&trade; Tuner</strong> from the <strong>ModusToolbox&trade; for VS Code extension</strong></p>
+</li>
+</ol>
+<p><img src="assets/images/launching_capsense_tuner_from_modustoolbox_vscode_extension.png" alt="ModusToolbox for VS Code panel for launching the CAPSENSE Tuner" style="width:800px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="6">
+<li>Connect to the device and start streaming data. You can generate a wear condition on the <strong>CSB1</strong> electrode, then touch the <strong>CSB2</strong> widget to observe the raw count on the <strong>WearDetectSensor0</strong> changing</li>
+</ol>
+<p><img src="assets/images/compensation_adjustment_in_tuner.png" alt="CAPSENSE Tuner showing temperature compensation adjustment measurements" style="width:1200px; height:auto; display:block; margin:0 auto;" /></p>
+<ol start="7">
+<li>Answer the guiding questions before proceeding:</li>
+</ol>
+<ul>
+<li>Why is <code>WEAR_DETECTION_TCCF</code> a negative value? What would happen to the compensated raw count if it were positive?</li>
+<li>Why does the compensation multiply the wear sensor's deviation <code>(raw - baseline)</code> by a ratio built from the reference sensor's own deviation, rather than multiplying the two raw counts directly?</li>
+<li>Why is the reference deviation applied as a multiplicative ratio instead of subtracting a fixed offset from the wear-sensor raw count?</li>
+<li>Why must <code>process_active_widgets_with_ktemp()</code> replace <code>Cy_CapSense_ProcessAllWidgets()</code> rather than run alongside it?</li>
+<li>Why is the adjusted raw count clamped to the valid sensor range before the baseline and difference counts are processed?</li>
+</ul>
+<p>Reference implementation: <a href="https://github.com/Infineon/mtb-training-psoc-4-msclp-advanced-widgets/tree/main/Lab_Solutions/lab_3_wear_detection/final_main_source_file/main.c"><strong>main.c: final project</strong></a></p>
+<h3 id="optional-challenge-measure-the-compensation">Optional challenge: measure the compensation<a class="headerlink" href="#optional-challenge-measure-the-compensation" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Challenge:</strong> Measure how much the compensation actually moves the wear-sensor raw count. Unlike the power-on wear challenge, this one runs in normal operation, so you can watch the effect live in the <strong>CAPSENSE&trade; Tuner</strong> without resetting the device.</p>
+<p>The active-mode correction is:</p>
+<div class="arithmatex">\[
+\mathrm{Adjusted\ Raw} = \mathrm{bsln} + (\mathrm{raw} - \mathrm{bsln}) \times \mathrm{Ktemp\text{-}ratio}
+\]</div>
+<div class="arithmatex">\[
+\mathrm{Ktemp\text{-}ratio} = 1.0 + \mathrm{tccf} \times \frac{\mathrm{ref\_raw} - \mathrm{ref\_bsln}}{\mathrm{ref\_bsln}}
+\]</div>
+<p>For each trial, change <code>WEAR_DETECTION_TCCF</code>, reprogram, and stream in the Tuner. Record the <strong>RefSensor0</strong> raw count and baseline, then disturb the <strong>CSB2</strong> reference electrode and record how far the <strong>WearDetectSensor0</strong> raw count moves.</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Trial</th>
+<th><code>WEAR_DETECTION_TCCF</code></th>
+<th>Change from default</th>
+<th>RefSensor0 deviation (<code>ref_raw - ref_bsln</code>)</th>
+<th>WearDetectSensor0 raw before disturbing CSB2</th>
+<th>WearDetectSensor0 raw while disturbing CSB2</th>
+<th>Change in raw count</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><code>0.0f</code></td>
+<td>Remove compensation entirely</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>-0.10f</code></td>
+<td>Reduce magnitude</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>-0.25f</code></td>
+<td>Project default, no change</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td><code>-0.50f</code></td>
+<td>Increase magnitude</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td><code>+0.25f</code></td>
+<td>Invert the sign</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Compare the measured change with the value predicted by the above two equations and answer the following:</p>
+<ul>
+<li>With <code>0.0f</code>, how much does the wear-sensor raw count move when only the reference electrode is disturbed?</li>
+<li>How does the measured change scale as the magnitude of the coefficient increases?</li>
+<li>With the sign inverted, does the reference disturbance get cancelled or amplified? Explain the result using the sign of the reference deviation</li>
+</ul>
+<blockquote>
+<p><strong>Note:</strong> A reference deviation is required for the compensation to do anything. If <code>ref_raw</code> equals <code>ref_bsln</code>, the ratio is exactly 1.0 and the raw count passes through unchanged regardless of the coefficient. Disturb <strong>CSB2</strong> while recording so that there is a deviation to compensate.</p>
+</blockquote>
+<h3 id="expected-results_1">Expected results<a class="headerlink" href="#expected-results_1" title="Permanent link">&para;</a></h3>
+<p>After programming the device, generate a wear condition on <strong>CSB1</strong>, begin streaming in the <strong>CAPSENSE&trade; Tuner</strong>, and touch the <strong>CSB2</strong> widget. Observe the <strong>WearDetectSensor0</strong> raw count while the reference sensor tracks the environmental change.</p>
+<p>The power-on wear detection flow should produce the following results:</p>
+<ul>
+<li>When the reset button and <strong>USER BTN</strong> are held during reset, the firmware measures the <strong>WearSensor0</strong> and <strong>RefSensor0</strong> capacitance values and stores them as the calibration values in emulated EEPROM</li>
+<li>On a subsequent startup, the firmware measures both sensors again, calculates the <code>RSCp-ratio</code> from the reference sensor, and applies it to the wear-sensor capacitance before making the wear decision</li>
+<li>When the compensated wear-sensor capacitance is at or below the calibrated wear value plus the detection margin, the device proceeds to the low-power WOT state. After the initial baseline scan, it can enter normal active operation</li>
+<li>When the compensated wear-sensor capacitance is above the calibrated wear value plus the detection margin, the device enters the <code>POWER_ON_WEAR</code> state. The <strong>LED3</strong> remains illuminated while the wear condition is detected</li>
+<li>In the <strong>CAPSENSE&trade; Tuner</strong>, the wear sensor displays the adjusted capacitance, calibration baseline, and difference count. The reference sensor displays its current capacitance, calibrated baseline, and reference deviation</li>
+</ul>
+<p>The temperature reference compensation flow should produce the following results:</p>
+<ul>
+<li>During each active or ALR scan, the firmware reads the <strong>RefSensor0</strong> raw count and baseline before the reference-sensor baseline is updated</li>
+<li>The firmware calculates <code>Ktemp-ratio</code> from the reference-sensor deviation and applies it to the <strong>WearDetectSensor0</strong> raw count relative to its baseline. The compensated raw count is clamped to the valid sensor range before difference counts and widget status are processed</li>
+<li>When temperature or humidity changes affect both sensors, the reference sensor tracks the environmental change and the compensated wear-sensor difference count remains closer to its baseline. This reduces false DON and DOFF conditions caused by environmental drift.</li>
+<li>When you generate a wear condition on <strong>CSB1</strong>, the compensated <strong>WearDetectSensor0</strong> result still exceeds the configured detection threshold and the <strong>LED3</strong> illuminates</li>
+<li>In the <strong>CAPSENSE&trade; Tuner</strong>, the <strong>WearDetectSensor0</strong> raw count, baseline, and difference count update as expected while the compensation is applied. The reference sensor values show the environmental deviation used to calculate <code>Ktemp-ratio</code></li>
+</ul>
+<p>Reference implementation: <a href="https://github.com/Infineon/mtb-training-psoc-4-msclp-advanced-widgets/tree/main/Lab_Solutions/lab_3_wear_detection/final_main_source_file/main.c"><strong>main.c: final project</strong></a></p>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="https://www.infineon.com/assets/row/public/documents/30/42/infineon-an85951-psoc-4-psoc-6-capsense-design-guide-applicationnotes-en.pdf">PSOC&trade; 4 and PSOC&trade; 6 MCU CAPSENSE&trade; design guide</a></li>
+<li><a href="https://www.infineon.com/assets/row/public/documents/30/42/infineon-an241228-wear-detection-with-psoc-4-capsense-applicationnotes-en.pdf?fileId=8ac78c8c960edfb5019613297dbc231b">Wear Detection with PSOC&trade; 4 CAPSENSE&trade;</a></li>
+</ul>
+<h2 id="revision-history">Revision history<a class="headerlink" href="#revision-history" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Document revision</th>
+<th>Date</th>
+<th>Description of changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>**</td>
+<td>2026-12-16</td>
+<td>Initial release</td>
+</tr>
+</tbody>
+</table>
+<h2 id="disclaimer">Disclaimer<a class="headerlink" href="#disclaimer" title="Permanent link">&para;</a></h2>
+<p>All referenced product or service names and trademarks are the property of their respective owners.</p>
+<p>The Bluetooth&reg; word mark and logos are registered trademarks owned by Bluetooth SIG, Inc., and any use of such marks by Infineon is under license.</p>
+<p>PSOC&trade;, formerly known as PSoC&trade;, is a trademark of Infineon Technologies. Any references to PSoC&trade; in this document or others shall be deemed to refer to PSOC&trade;.</p>
+<hr />
+<p>(c) 2026, Infineon Technologies AG, or an affiliate of Infineon Technologies AG. All rights reserved.
+This software, associated documentation and materials ("Software") is owned by Infineon Technologies AG or one of its affiliates ("Infineon") and is protected by and subject to worldwide patent protection, worldwide copyright laws, and international treaty provisions. Therefore, you may use this Software only as provided in the license agreement accompanying the software package from which you obtained this Software. If no license agreement applies, then any use, reproduction, modification, translation, or compilation of this Software is prohibited without the express written permission of Infineon.
+<br>
+Disclaimer: UNLESS OTHERWISE EXPRESSLY AGREED WITH INFINEON, THIS SOFTWARE IS PROVIDED AS-IS, WITH NO WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, ALL WARRANTIES OF NON-INFRINGEMENT OF THIRD-PARTY RIGHTS AND IMPLIED WARRANTIES SUCH AS WARRANTIES OF FITNESS FOR A SPECIFIC USE/PURPOSE OR MERCHANTABILITY. Infineon reserves the right to make changes to the Software without notice. You are responsible for properly designing, programming, and testing the functionality and safety of your intended application of the Software, as well as complying with any legal requirements related to its use. Infineon does not guarantee that the Software will be free from intrusion, data theft or loss, or other breaches ("Security Breaches"), and Infineon shall have no liability arising out of any Security Breaches. Unless otherwise explicitly approved by Infineon, the Software may not be used in any application where a failure of the Product or any consequences of the use thereof can reasonably be expected to result in personal injury.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="Presentation/PSOC%28TM%29%204%20CAPSENSE%28TM%29%20advanced%20widgets.pdf" class="md-footer__link md-footer__link--prev" aria-label="Previous: Presentation">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Presentation
+              </div>
+            </div>
+          </a>
+        
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.top", "navigation.footer", "navigation.expand", "toc.integrate", "search.suggest", "search.highlight", "content.code.copy"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="javascripts/collapsible.js"></script>
+      
+        <script src="javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
